@@ -29,4 +29,5 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- **Khác biệt:** Sơ đồ vẽ tay trong `lineage-doanh-thu-theo-kenh.md` có **7 cạnh**, nhiều hơn sơ đồ tự động (**6 cạnh**) đúng 1 cạnh: `su_kien_ung_dung --> chuyen_di`.
+- **Lý do công cụ không thấy:** `scripts/lineage.py` chỉ phân tích cú pháp các tệp SQL trong `du-lieu/sql/0*.sql`, còn bước tổng hợp nhật ký sự kiện `su_kien_ung_dung` thành bảng chuyến đi `chuyen_di` diễn ra trong mã nguồn ứng dụng đặt xe (nằm ngoài tầng SQL). Vì vậy cần kết hợp lineage tự động với lineage vẽ tay để không bỏ sót nguồn gốc dữ liệu đầu vào.

@@ -17,9 +17,9 @@ flowchart LR
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
-| 1 | su_kien_ung_dung | Ghi nhận nhật ký sự kiện thô từ ứng dụng đặt xe | Không |  |
-| 2 | chuyen_di | Tổng hợp sự kiện ứng dụng thành bản ghi chuyến đi (một dòng/chuyến) | Không |  |
-| 3 | thanh_toan | Ghi nhận giao dịch thanh toán và hoàn tiền (kèm cột `so_tien`, `don_vi`) | Không |  |
+| 1 | su_kien_ung_dung | Ghi nhận nhật ký sự kiện thô từ ứng dụng đặt xe | Không | Trưởng khối Vận hành; Trưởng khối Tài chính; Trưởng Marketing; Trưởng nhóm Phân tích kinh doanh; Trưởng Data Engineering; Steward dữ liệu chuyến đi; Steward dữ liệu doanh thu |
+| 2 | chuyen_di | Tổng hợp sự kiện ứng dụng thành bản ghi chuyến đi (một dòng/chuyến) | Không | Trưởng khối Vận hành; Trưởng khối Tài chính; Trưởng Marketing; Trưởng nhóm Phân tích kinh doanh; Trưởng Data Engineering; Steward dữ liệu chuyến đi; Steward dữ liệu doanh thu |
+| 3 | thanh_toan | Ghi nhận giao dịch thanh toán và hoàn tiền (kèm cột `so_tien`, `don_vi`) | Không | Trưởng khối Tài chính; Trưởng Marketing; Trưởng nhóm Phân tích kinh doanh; Trưởng Data Engineering; Steward dữ liệu doanh thu |
 | 4 | stg_chuyen_di | Lọc các chuyến có `trang_thai = 'hoan_thanh'` và loại bản ghi không hợp lệ (`01_stg_chuyen_di.sql`) | Có | Trưởng khối Vận hành; Trưởng khối Tài chính; Trưởng Data Engineering; Steward dữ liệu chuyến đi |
 | 5 | stg_thanh_toan | Lọc giao dịch thanh toán thành công nhưng chưa chuẩn hóa cột `don_vi` (`02_stg_thanh_toan.sql`) | Có | Trưởng khối Tài chính; Trưởng Marketing; Trưởng nhóm Phân tích kinh doanh; Trưởng Data Engineering; Steward dữ liệu doanh thu |
 | 6 | doanh_thu_theo_kenh | Ghép `stg_chuyen_di` với `stg_thanh_toan`, cộng `SUM(so_tien)` theo `kenh` và ngày mà không quy đổi `don_vi = 'nghin_VND'` của đối tác `HK02` sang `VND` — gây sụt ảo -18,9% (`03_doanh_thu_theo_kenh.sql`) | Có | Trưởng khối Tài chính; Trưởng Marketing; Trưởng nhóm Phân tích kinh doanh; Trưởng Data Engineering; Steward dữ liệu doanh thu |
