@@ -2,14 +2,14 @@
 
 > Ví dụ hư cấu ở CaseCo. Ghi chép của nhóm trong giờ lab, xuất từ trang lab-ngay-3.html.
 
-**Nhóm:** NhomFirstTable
+**Nhóm:** TheFirstTable
 **Ngày:** 2026-12-02
 
 ## Phân công
 
 | Mảng | Người làm |
 | --- | --- |
-| Nghiệp vụ: thuật ngữ, catalog, golden record | Võ Công Minh - 2A202603520 - @VOX304, Đậu Phúc Đức - 2A202603580 - @@Dpduc313 |
+| Nghiệp vụ: thuật ngữ, catalog, golden record | Võ Công Minh - 2A202603520 - @VOX304, Đậu Phúc Đức - 2A202603580 - @Dpduc313 |
 | Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | Nguyễn Khánh Vinh - 2A202603390 - @vinhnk2753-blip |
 
 ## Câu hỏi kỹ thuật
