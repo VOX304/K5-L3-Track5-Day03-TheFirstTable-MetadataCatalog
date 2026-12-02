@@ -18,18 +18,20 @@
 
 > Một hai câu: hệ thống của PHE có ghi sai ca tử vong nào không, hay vấn đề nằm ở chỗ khác?
 
-- Hệ thống của PHE không nhập sai dòng dữ liệu nào; vấn đề nằm ở **định nghĩa đo lường không còn phù hợp với mục đích sử dụng** (không có cửa sổ thời gian) và thiếu metadata nghiệp vụ rõ ràng trên dashboard. Đây vẫn là vấn đề chất lượng dữ liệu về mặt ngữ nghĩa (*fitness for use*) và tính nhất quán giữa Anh với Scotland.
+- Hệ thống của PHE không nhập sai dòng dữ liệu nào. Vấn đề nằm ở định nghĩa. Định nghĩa không có cửa sổ thời gian, nên con số không còn hợp với mục đích sử dụng.
+- Dashboard cũng thiếu metadata nghiệp vụ giải thích cách đếm. Đây vẫn là vấn đề chất lượng dữ liệu về ngữ nghĩa, vì con số không hợp mục đích sử dụng và không nhất quán giữa Anh với Scotland.
 
 ## 3. Ai ký định nghĩa?
 
 > Tên chức danh (không phải phòng ban) của người duyệt, và vì sao không phải đội dữ liệu.
 
-- Chức danh người ký phải là lãnh đạo chuyên môn/thống kê cấp liên vùng chịu trách nhiệm về chỉ số công bố (tương ứng ở doanh nghiệp/CaseCo là **Chủ tịch hội đồng dữ liệu** cho thuật ngữ dùng chung đa khối), không phải đội dữ liệu/Data Engineering vì đội dữ liệu chỉ là custodian vận hành kỹ thuật, không có thẩm quyền quyết định chính sách và ý nghĩa nghiệp vụ.
+- Người ký là lãnh đạo chuyên môn thống kê cấp liên vùng, người chịu trách nhiệm về chỉ số được công bố. Ở CaseCo, chức danh tương ứng cho thuật ngữ dùng chung nhiều khối là Chủ tịch hội đồng dữ liệu.
+- Người ký không phải đội dữ liệu hay Data Engineering. Đội dữ liệu là custodian, vận hành hệ thống kỹ thuật, và không có quyền quyết định chính sách hay ý nghĩa nghiệp vụ của chỉ số.
 
 ## 4. Áp vào CaseCo: "chuyến hoàn thành"
 
 > Viết một định nghĩa đủ ba thành phần cho CaseCo. Ba con số ở Phụ lục 3 (5.083, 4.894, 5.247)
 > khác nhau vì sao? Định nghĩa của nhóm cho ra con số nào?
 
-- Định nghĩa: Là chuyến đi được tài xế bấm "kết thúc chuyến" (`trang_thai = 'hoan_thanh'`, có `ket_thuc_luc`) trong kỳ báo cáo theo ngày/tuần (giờ Việt Nam), tổng hợp từ bảng dữ liệu chuyến đi (`chuyen_di`).
-- Con số và lý do: Định nghĩa này cho ra **5.083** chuyến (Vận hành, `dinh-nghia-a.sql`). Ba con số `5.083` (Vận hành), `4.894` (Tài chính — thanh toán thành công trừ hoàn tiền 7 ngày, `dinh-nghia-b.sql`) và `5.247` (Marketing — không hủy trong 2 phút đầu, `dinh-nghia-c.sql`) đều không sai dữ liệu mà khác nhau do đo 3 sự kiện, 3 khoảng thời gian và 3 nguồn dữ liệu khác nhau; giải pháp là tách tên riêng cho chỉ số của Tài chính (`Chuyến hoàn tất thanh toán`) và Marketing (`Chuyến đặt hợp lệ`).
+- Định nghĩa: chuyến hoàn thành là chuyến tài xế bấm "kết thúc chuyến" trong kỳ báo cáo theo ngày hoặc tuần, tính theo giờ Việt Nam. Nguồn là bảng `chuyen_di`, lấy các dòng có `trang_thai = 'hoan_thanh'` và có `ket_thuc_luc`.
+- Con số và lý do: định nghĩa của nhóm cho ra 5.083 chuyến, đúng con số của Vận hành trong `dinh-nghia-a.sql`. Tài chính đếm 4.894 thanh toán thành công, trừ hoàn tiền trong 7 ngày, theo `dinh-nghia-b.sql`. Marketing đếm 5.247 lượt đặt không bị hủy trong 2 phút đầu, theo `dinh-nghia-c.sql`. Không con số nào sai dữ liệu. Ba con số khác nhau vì ba khối đo ba sự kiện khác nhau, trên ba khoảng thời gian và ba nguồn khác nhau. Nhóm đề xuất đặt tên riêng cho chỉ số của Tài chính là `Chuyến hoàn tất thanh toán` và của Marketing là `Chuyến đặt hợp lệ`.
