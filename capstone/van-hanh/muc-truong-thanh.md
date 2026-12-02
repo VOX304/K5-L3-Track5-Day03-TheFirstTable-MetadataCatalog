@@ -1,14 +1,14 @@
-# Mức trưởng thành governance của CaseCo · Nhóm …
+# Mức trưởng thành governance của CaseCo · Nhóm TheFirstTable
 
 > Chép điểm nhóm đã chấm ở Ngày 2 rồi cập nhật dòng **Metadata và glossary** theo [handout 08](../../docs/handouts/08-exit-ticket-va-reflection.md). Điểm 1–5. Mọi điểm từ 2 trở lên phải có bằng chứng là **đường dẫn tới một file trong repo** ("cho tôi xem"). Ngày 3 kiểm bằng chứng của dòng Metadata và glossary trong repo này; các dòng khác ghi đường dẫn ở repo Ngày 2.
 
 | Chiều | Điểm (1–5) | Bằng chứng (đường dẫn file) | Bước tiếp theo |
 |---|---|---|---|
-| Vai trò | … | … | … |
-| Cơ quan và quyết định | … | … | … |
-| Chính sách và tiêu chuẩn | … | … | … |
-| Metadata và glossary | … | … | … |
-| Chất lượng dữ liệu | … | … | … |
-| Bảo vệ dữ liệu cá nhân | … | … | … |
+| Vai trò | 2 | Repo Ngày 2 `VOX304/K5-L3-Track5-Day02-NhomFirstTable-GovernanceCouncil`, `ngay-02/lab-hoi-dong.md`: có phân vai owner, steward, custodian cho dữ liệu chuyến đi; chưa ghi theo từng bảng | Lập danh sách bảng, ghi owner, steward, custodian cho từng bảng và ban hành để áp dụng chung |
+| Cơ quan và quyết định | 2 | Repo Ngày 2 `VOX304/K5-L3-Track5-Day02-NhomFirstTable-GovernanceCouncil`, `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`, `capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md`: có tầng và người ký; chưa thấy văn bản ban hành tầng, nhịp họp | Viết so-do-governance.md (bốn tầng, thành phần, người ký, nhịp họp, tín hiệu leo thang), trình duyệt và ban hành |
+| Chính sách và tiêu chuẩn | 1 | Chưa có bằng chứng | Viết 1 chính sách và 1 tiêu chuẩn cho dữ liệu chuyến đi; ghi người duyệt, người thi hành, cách đo; giao người giữ |
+| Metadata và glossary | 4 | `capstone/catalog/README.md` có 11/11 dòng đủ owner, mô tả đã duyệt và cột dữ liệu cá nhân. `capstone/thuat-ngu.md` có 10 thuật ngữ, mỗi thuật ngữ có sự kiện, khoảng thời gian, steward và người duyệt. `capstone/catalog/lineage-doanh-thu-theo-kenh.md` là lineage vẽ tay, đã so với `capstone/catalog/lineage-tu-dong.md` và ghi khác biệt ở cạnh `su_kien_ung_dung` sang `chuyen_di`. `capstone/catalog/golden-record-tai-xe.md` có nguồn thắng cho từng trường. `capstone/catalog/hop-dong-chuyen-di.md` có ngưỡng là con số và báo trước 14 ngày. `capstone/van-hanh/charter-v0.md` có luồng duyệt thuật ngữ và nhịp rà lại | Sửa thuật ngữ "Doanh thu theo kênh" để tính hoàn tiền theo mốc `thanh_toan_luc`. Viết hợp đồng cho `thanh_toan` với quy tắc 100% dòng có `don_vi = 'VND'`, rồi chạy truy vấn kiểm tra quy tắc này tự động mỗi ngày để tiến tới mức 5 |
+| Chất lượng dữ liệu | 1 | Chưa có bằng chứng về quy tắc có ngưỡng và người đọc | Đặt quy tắc định dạng số điện thoại: có ngưỡng, Steward giữ và đọc hàng tuần |
+| Bảo vệ dữ liệu cá nhân | 1 | Đã phân vai DPO, nhưng chưa thấy cách làm lặp lại được hay kết quả đánh giá tác động | Lập quy trình rà soát dữ liệu nhạy cảm và đánh giá tác động; ghi người làm, thời hạn, nơi lưu kết quả |
 
-Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: …
+Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: Bảo vệ dữ liệu cá nhân, vì dữ liệu chuyến đi và số điện thoại được đề xuất dùng cho marketing và chia sẻ ra ngoài, trong khi nhóm chưa kiểm tra xong danh mục dữ liệu nhạy cảm và chưa thấy kết quả đánh giá tác động.
