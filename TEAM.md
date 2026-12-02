@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 03
 
-- **Tên nhóm**
+- **Tên nhóm** 
 - **Lớp**
 
 ## Thành viên và mảng trong Lab 3

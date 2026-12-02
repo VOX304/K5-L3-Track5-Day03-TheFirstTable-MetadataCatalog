@@ -2,15 +2,15 @@
 
 > Ví dụ hư cấu ở CaseCo. Ghi chép của nhóm trong giờ lab, xuất từ trang lab-ngay-3.html.
 
-**Nhóm:** 
+**Nhóm:** NhomFirstTable
 **Ngày:** 2026-12-02
 
 ## Phân công
 
 | Mảng | Người làm |
 | --- | --- |
-| Nghiệp vụ: thuật ngữ, catalog, golden record | |
-| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | |
+| Nghiệp vụ: thuật ngữ, catalog, golden record | Võ Công Minh - 2A202603520 - @VOX304, Đậu Phúc Đức - 2A202603580 - @@Dpduc313 |
+| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | Nguyễn Khánh Vinh - 2A202603390 - @vinhnk2753-blip |
 
 ## Câu hỏi kỹ thuật
 
@@ -28,12 +28,12 @@
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Thuật ngữ đủ ba thành phần | | |
-| Người duyệt đúng tầng | | |
-| Catalog có owner nghiệp vụ | | |
-| Lineage và lỗi | | |
-| Hợp đồng kiểm tra được | | |
-| Tổng | 0/100 | |
+| Thuật ngữ đủ ba thành phần | 20 | Đạt |
+| Người duyệt đúng tầng | 20 | Đạt |
+| Catalog có owner nghiệp vụ | 20 | Đạt |
+| Lineage và lỗi | 20 | Đạt |
+| Hợp đồng kiểm tra được | 20 | Đạt |
+| Tổng | 100/100 | Đạt |
 
 ## Kết luận và bài học rút ra
 
