@@ -28,6 +28,7 @@
 | gia_cuoc_vnd không âm và đúng đơn vị VND (chuyến hoàn thành >= 1.000 VND) | 100% | Truy vấn kiểm tra tự động hằng ngày |
 | Chuyến hoàn thành có đủ gia_cuoc_vnd và ket_thuc_luc (không NULL) | >= 99,5% | Truy vấn đếm tỷ lệ hợp lệ hằng ngày |
 | kenh thuộc danh sách (ung_dung, doi_tac, doanh_nghiep) và chuyen_id duy nhất | 100% | Truy vấn kiểm tra miền giá trị và trùng lặp hằng ngày |
+| Chuyến có kenh = 'doi_tac' phải có doi_tac_id không NULL và khớp danh mục đối tác | 100% | Truy vấn kiểm tra khóa đối tác hằng ngày |
 
 ## Thay đổi
 

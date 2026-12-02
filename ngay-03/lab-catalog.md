@@ -34,3 +34,8 @@
 | Lineage và lỗi | | |
 | Hợp đồng kiểm tra được | | |
 | Tổng | 0/100 | |
+
+## Kết luận và bài học rút ra
+
+- **Kết luận CaseCo:** Không cắt ngân sách Marketing theo số liệu dashboard lỗi. Chỉ `doanh_nghiep` tuần `2026-11-16` (−18,4%) là dao động thật; `doi_tac` tuần `2026-11-23` (−18,9%) là lỗi đơn vị tiền (`67` dòng `HK02` ghi `nghin_VND` cộng thẳng vào `VND` ở `03_doanh_thu_theo_kenh.sql`, thiếu `9.015.975` đồng; doanh thu thật là `43.535.000` đồng, `+2,3%`, tỷ lệ ngân sách đúng là `25,5%`).
+- **Bài học cốt lõi:** (1) Pipeline SQL chạy không lỗi không đảm bảo dữ liệu đúng ngữ nghĩa — mọi kết luận phải có bằng chứng truy được tới bảng, cột, dòng SQL; (2) Công cụ lineage tự động không thấy bước ngoài SQL (`su_kien_ung_dung → chuyen_di`), cần kết hợp lineage vẽ tay; (3) Cần tách rõ tên thuật ngữ đủ 3 thành phần (`5.083` / `4.894` / `5.247`), phân rõ Owner nghiệp vụ vs Custodian kỹ thuật trong Catalog, đặt luật survivorship theo từng trường cho Golden Record và chặn lỗi đầu nguồn bằng Data Contract có đơn vị, ngưỡng số và số ngày báo trước.
